@@ -1,0 +1,8 @@
+{
+  "title": "Binary dielectric gratings as two-photon interferometers: code and results",
+  "upload_type": "software",
+  "description": "Notebook and solver (Fourier modal method) that compute the scattering matrices of binary fused-silica gratings with three propagating orders, the resulting two-photon coincidence statistics, and designs approaching the balanced Fourier three-port; includes all computed results and figures of the associated article.",
+  "creators": [{"name": "Hamam, Habib", "affiliation": "Université de Moncton"}],
+  "license": "MIT",
+  "keywords": ["diffraction grating", "two-photon interference", "Hong-Ou-Mandel", "multiport beam splitter", "rigorous coupled-wave analysis"]
+}

@@ -1,0 +1,18 @@
+Binary dielectric gratings as two-photon interferometers: summary of computed results
+versions {'python': '3.13.18', 'numpy': '2.5.3', 'scipy': '1.18.1'}
+
+validation: published efficiencies {'TE': [0.32468891765570984, 0.32507212408350483], 'TM': [0.3295087985137594, 0.3297411454766664]}; interface error 5.4e-15
+A published TE: D 0.1449 / 0.2627 (substrate / outside), K 0.8551 / 0.7373, D_c 0.0467 / 0.0415
+A published TM: D 0.1520 / 0.1707 (substrate / outside), K 0.9725 / 0.9456, D_c 0.1396 / 0.1464
+A TE_shallow TE: D 0.0688 / 0.2036 (substrate / outside), K 0.9313 / 0.7964, D_c 0.0434 / 0.0521
+A TE_shallow TM: D 0.3286 / 0.3425 (substrate / outside), K 0.9651 / 0.9371, D_c 0.3173 / 0.3226
+A TM_moderate TE: D 0.1573 / 0.2871 (substrate / outside), K 0.8497 / 0.7129, D_c 0.1032 / 0.0899
+A TM_moderate TM: D 0.0266 / 0.0506 (substrate / outside), K 0.9740 / 0.9495, D_c 0.0161 / 0.0253
+A both TE: D 0.1128 / 0.2400 (substrate / outside), K 0.8873 / 0.7600, D_c 0.0406 / 0.0580
+A both TM: D 0.1130 / 0.1211 (substrate / outside), K 0.9561 / 0.9296, D_c 0.1029 / 0.1010
+A TM_deep TE: D 0.7616 / 0.7643 (substrate / outside), K 0.8665 / 0.6798, D_c 0.7596 / 0.7602
+A TM_deep TM: D 0.0238 / 0.0456 (substrate / outside), K 0.9767 / 0.9546, D_c 0.0108 / 0.0233
+frontier TE: h<=1: 0.1253, h<=2: 0.0687, h<=3: 0.0580, h<=4: 0.0580, h<=6: 0.0580
+frontier TM: h<=1: 0.2516, h<=2: 0.0447, h<=3: 0.0447, h<=4: 0.0244, h<=6: 0.0238
+frontier both: h<=1: 0.2516, h<=2: 0.1158, h<=3: 0.1158, h<=4: 0.1128, h<=6: 0.1128
+propositions: 6.4e-16, largest min-V 0.3626
