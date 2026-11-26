@@ -1,5 +1,7 @@
 # Binary dielectric gratings as two-photon interferometers
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24571326.svg)](https://doi.org/10.5281/zenodo.24571326)
+
 Code and results for the article *Binary dielectric gratings as two-photon interferometers: rigorous designs and limits* (H. Hamam).
 
 A binary fused-silica grating with a period between 1 and 2/n wavelengths has three propagating orders on each side. Used with three input directions, it is a three-input, three-output element for photons. This repository computes the full scattering matrix of such gratings with the Fourier modal method (rigorous coupled-wave analysis), evaluates the two-photon coincidence statistics it produces, and designs gratings whose statistics approach those of the balanced Fourier three-port.
@@ -33,7 +35,7 @@ The results in `outputs/` were produced with Python 3.13, NumPy 2.5 and SciPy 1.
 
 ## Citation
 
-Please cite the article and the archived release of this repository (see `CITATION.cff`).
+Please cite the article and the archived release of this repository: H. Hamam, *Binary dielectric gratings as two-photon interferometers: code and results*, v1.0.0, Zenodo (2026), https://doi.org/10.5281/zenodo.24571326 (see `CITATION.cff`).
 
 ## License
 
